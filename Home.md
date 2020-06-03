@@ -1,9 +1,9 @@
-# Wyzecam API (unofficial, reverse engineered for experimental use only).
+# Wyzecam API (unofficial, reverse-engineered for experimental use only).
 ---
-Wyzecams are awesome. At 19$, these are the perfect Wi-Fi cameras. They are reliable, well built and the Wyzecam mobile app is well made. 
+Wyzecams are awesome. At 19$, these are the perfect Wi-Fi cameras. They are reliable, well built, and the Wyzecam mobile app is well made. 
 Feel free to participate, issue pull requests, etc.
 
-**Disclaimer : This repository is for fun only. WizeLabs is a wonderful company, do no harm and be civilized.**
+**Disclaimer: This repository is for fun only. WyzeLabs is a wonderful company, do no harm and be civilized.**
 
 ## 1. Login method.
 
@@ -30,15 +30,15 @@ JSON payload :
 
 Field Key  | Field Type | Details
 ------------- | ------------- | -------------
-phone_id | GUID | A unique phone identifiant. For that purpose, you [may generate a new GUID](https://www.guidgenerator.com/). As example, here is a valid GUID : ```bc151f39-787b-4871-be27-5a20fd0a1937```.
-app_name | String | Mabile App Name. Currenly using ```com.hualai.WyzeCam```.
+phone_id | GUID | A unique phone identifier. For that purpose, you [may generate a new GUID](https://www.guidgenerator.com/). As example, here is a valid GUID : ```bc151f39-787b-4871-be27-5a20fd0a1937```.
+app_name | String | Mobile App Name. Currently using ```com.hualai.WyzeCam```.
 app_ver | String | Mobile app version. Currently using ```com.hualai___2.6.62```.
 sc  | String (32 char length) | TBD.
 sv  | String (32 char length) | TBD.
 ts | Time | Current time in milliseconds.
 user_name | String | Your Wyzecam email.
 password | String | Your Wyzecam password. Hash is made of ```MD5(MD5(password))```.
-access_token | String | For the login request, this field is empty. Upon a successful login, the access_token will be returned as a JSON value
+access_token | String | For the login request, this field is empty. Upon successful login, the access_token is returned as a JSON value.
 
 Example with cURL:
 ```
@@ -81,7 +81,7 @@ TBD
 
 ```
 
-## 2. List devices (get list of Wyze Devices).
+## 2. List devices (get a list of Wyze Devices).
 
 URL: POST https://api.wyzecam.com/app/v2/home_page/get_object_list
 
@@ -103,11 +103,11 @@ Field Key  | Field Type | Details
 ------------- | ------------- | -------------
 sc  | String (32 char length) | TBD.
 sv  | String (32 char length) | TBD.
-app_ver | String | Mobile app version. Curently using ```com.hualai___1.1.52```.
+app_ver | String | Mobile app version. Currently using ```com.hualai___1.1.52```.
 ts | Time | Current time in milliseconds.
 access_token | String | An access token acquired at login.
 refresh_token | String | An access token acquired at login.
-phone_id | GUID | A unique phone identifiant. For that purpose, you [may generate a new GUID](https://www.guidgenerator.com/). As example, here is a valid GUID : ```bc151f39-787b-4871-be27-5a20fd0a1937```.
+phone_id | GUID | A unique phone identifier. For that purpose, you [may generate a new GUID](https://www.guidgenerator.com/). As example, here is a valid GUID : ```bc151f39-787b-4871-be27-5a20fd0a1937```.
 
 Example with cURL:
 ```
@@ -147,7 +147,7 @@ JSON response example:
 	}
 }
 ```
-## 3. Get Property List.
+## 3. Get the Property List.
 
 URL: POST https://api.wyzecam.com/app/v2/device/get_property_list
 
@@ -194,7 +194,7 @@ PID  | Value | Details
 ------------- | ------------- | -------------
 P1302 | 0/1 | 0 = No Motion  1 = Motion
 P1303 | 0/100 | Current reported Battery Voltage.
-P1304 | 0/100 | Current reported RSSI. Lower the Number the better.
+P1304 | 0/100 | Current reported RSSI. Lower the Number, the better.
 P5 | 0/1 | 0 = Offline  1 = Online
 ```
 {
