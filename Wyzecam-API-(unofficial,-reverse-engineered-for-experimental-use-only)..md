@@ -1,5 +1,3 @@
-# Wyzecam API (unofficial, reverse-engineered for experimental use only).
----
 Wyzecams are awesome. At 19$, these are the perfect Wi-Fi cameras. They are reliable, well built, and the Wyzecam mobile app is well made. 
 Feel free to participate, issue pull requests, etc.
 
